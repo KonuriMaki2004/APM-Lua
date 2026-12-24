@@ -1,5 +1,7 @@
 # APM-Lua
 
+[![License: MITNC-1.0](https://img.shields.io/badge/License-MITNC--1.0-blue.svg)](LICENSE)
+
 Набор скриптов Lua для ArduPilot / ArduCopter, расширяющих поведение в полёте во время работы прошивки.
 
 > ## ⚠️ Условия применимости

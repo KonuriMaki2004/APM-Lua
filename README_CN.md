@@ -1,5 +1,7 @@
 # APM-Lua
 
+[![License: MITNC-1.0](https://img.shields.io/badge/License-MITNC--1.0-blue.svg)](LICENSE)
+
 面向 ArduPilot / ArduCopter 的 Lua 脚本集合，用于在固件运行时扩展飞行行为。
 
 > ## ⚠️ 适用范围声明

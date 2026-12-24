@@ -1,5 +1,7 @@
 # APM-Lua
 
+[![License: MITNC-1.0](https://img.shields.io/badge/License-MITNC--1.0-blue.svg)](LICENSE)
+
 Conjunto de scripts Lua para ArduPilot / ArduCopter que amplían el comportamiento de vuelo durante la ejecución del firmware.
 
 > ## ⚠️ Aviso de aplicabilidad
