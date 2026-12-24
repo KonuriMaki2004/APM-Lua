@@ -1,5 +1,7 @@
 # APM-Lua
 
+[![License: MITNC-1.0](https://img.shields.io/badge/License-MITNC--1.0-blue.svg)](LICENSE)
+
 مجموعة من نصوص Lua الخاصة بـ ArduPilot / ArduCopter، لتوسيع سلوك الطيران أثناء تشغيل البرنامج الثابت.
 
 > ## ⚠️ إشعار نطاق التطبيق
